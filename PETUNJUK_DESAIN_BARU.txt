@@ -1,0 +1,15 @@
+KELAS DIGITAL — PEMBARUAN TAMPILAN
+
+Hanya tampilan yang diperbarui. Fitur, SQL, koneksi, login, dan JavaScript tetap sama.
+
+UNTUK APLIKASI YANG SUDAH TERPASANG:
+1. Simpan salinan folder aplikasi lama terlebih dahulu.
+2. Dari paket ini, salin assets/css/style.css dan includes/header.php serta includes/footer.php.
+3. Salin auth/login.php, auth/register.php, guru/dashboard.php, siswa/dashboard.php, guru/kelas_detail.php, siswa/kelas_detail.php ke lokasi yang sama di aplikasi lama.
+4. Jangan menimpa config/koneksi.php, uploads, atau mengimpor ulang SQL. Data dan pengaturan lama tidak perlu diubah.
+5. Buka aplikasi seperti biasa melalui localhost. Tekan Ctrl+F5 agar tampilan terbaru terlihat.
+
+UNTUK PEMASANGAN BARU:
+Paket ini tetap berisi aplikasi lengkap. Ikuti README_TAHAP_4_LENGKAP.txt.
+
+Bootstrap masih memakai CDN seperti paket asli, sehingga membutuhkan internet. Font memakai huruf bawaan komputer, tanpa layanan font tambahan.
